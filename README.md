@@ -65,14 +65,6 @@ GestorFicheirosPersonalizavel/
 - Quando há um erro, os ficheiros movidos até esse momento ficam nas subpastas.
 - O `DockerFile` não permite usar a interface gráfica sem configuração adicional.
 
-## Próximos passos
-
-- [ ] Validar o caminho antes de organizar
-- [ ] Construir os caminhos com `pathlib`, para funcionar noutros sistemas
-- [ ] Tratar ficheiros sem extensão e nomes repetidos
-- [ ] Permitir personalizar as regras de organização
-- [ ] Limpar o `requirements.txt`
-
 ## Licença
 
 Este repositório não contém um ficheiro `LICENSE`. Não está, por isso, especificada uma licença para a utilização, modificação ou distribuição do código-fonte.
